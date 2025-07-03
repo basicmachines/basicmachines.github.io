@@ -1,4 +1,4 @@
-# jemdoc: menu{MENU}{expertise.html}, nofooter  
+# jemdoc: menu{MENU}{expertise.html}, nofooter
 =Expertise
 
 I have a variety of expertise in three main areas:
@@ -13,7 +13,7 @@ I have a variety of expertise in three main areas:
 
 == Production optimization
 
-Between 1998 and 2003 I worked as a management consultant implementing improved operating practices in heavy industrial manufacturing operations (bulk chemicals, oil and gas). This was a formative period where I learned very powerful techniques in promoting effective behaviours through /data-driven management and decision-making/. 
+Between 1998 and 2003 I worked as a management consultant implementing improved operating practices in heavy industrial manufacturing operations (bulk chemicals, oil and gas). This was a formative period where I learned very powerful techniques in promoting effective behaviours through /data-driven management and decision-making/.
 
 Some of the key techniques I was trained on were:
 - Management control and reporting systems
@@ -44,7 +44,7 @@ The increasing availability of good measurement data and integrated information 
 
 Firstly, advanced process control (APC) and other real-time optimization techniques require a solid bedrock of well-maintained instrumentation and [https://blog.ipcos.com/blog/advanced-process-control-pid-tuning-is-the-first-step well-tuned distributed control systems], integrated with process and business information systems. Such systems are costly to maintain and require specialised skills and dedicated resources, which are typically in short supply.
 
-Secondly, these solutions require more sophisticated mathematical models and advanced data analysis techniques. While there has been a metaphorical explosion in research on machine learning and AI, very few of the methods or results are applicable to industrial process control and optimization. Instead, data-driven approaches based on first-principles models and well-proven methods from control engineering such as [https://en.wikipedia.org/wiki/System_identification system identification], [https://en.wikipedia.org/wiki/Model_predictive_control model predictive control] and [https://en.wikipedia.org/wiki/Moving_horizon_estimation moving-horizon estimation] are more likely to yield safe, reliable and effective solutions. The problem is, you need a control engineering degree to know how to design and implement them. 
+Secondly, these solutions require more sophisticated mathematical models and advanced data analysis techniques. While there has been a metaphorical explosion in research on machine learning and AI, very few of the methods or results are applicable to industrial process control and optimization. Instead, data-driven approaches based on first-principles models and well-proven methods from control engineering such as [https://en.wikipedia.org/wiki/System_identification system identification], [https://en.wikipedia.org/wiki/Model_predictive_control model predictive control] and [https://en.wikipedia.org/wiki/Moving_horizon_estimation moving-horizon estimation] are more likely to yield safe, reliable and effective solutions. The problem is, you need a control engineering degree to know how to design and implement them.
 
 Realising these challenges and opportunities, I decided back in 2013 to start my own [consulting.html consulting business] and invested in developing knowledge and skills in the following areas:
 
@@ -62,3 +62,4 @@ Realising these challenges and opportunities, I decided back in 2013 to start my
 - Deep learning ([https://www.coursera.org/specializations/deep-learning course])
 - Reinforcement learning (UBC directed studies course)
 - Non-linear system identification ([https://www.nonlinearbenchmark.org/mini-course KU Leuven short course]).
+- Hands-on CasADi course on optimal control ([https://yacoda-training.teachable.com/p/ocp Yacoda Training, online])
