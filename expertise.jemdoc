@@ -46,11 +46,11 @@ Firstly, advanced process control (APC) and other real-time optimization techniq
 
 Secondly, these solutions require more sophisticated mathematical models and advanced data analysis techniques. While there has been a metaphorical explosion in research on machine learning and AI, very few of the methods or results are applicable to industrial process control and optimization. Instead, data-driven approaches based on first-principles models and well-proven methods from control engineering such as [https://en.wikipedia.org/wiki/System_identification system identification], [https://en.wikipedia.org/wiki/Model_predictive_control model predictive control] and [https://en.wikipedia.org/wiki/Moving_horizon_estimation moving-horizon estimation] are more likely to yield safe, reliable and effective solutions. The problem is, you need a control engineering degree to know how to design and implement them. 
 
-Realising these challenges and opportunities, I decided back in 2013 to start my own [consulting.html consulting business] and invested in developing knowledge and skills in the following areas:
+Realising these challenges and opportunities, I decided to start my own [consulting.html consulting business] in 2016 and invested in developing knowledge and skills in the following areas:
 
-- Dynamic optimization ([http://apmonitor.com/do/Dynamic BYU course])
+- Dynamic optimization ([https://apmonitor.com/do/ BYU online course])
 - High-level computer programming languages ([https://github.com/billtubbs/lang-comp Python, MATLAB, Julia])
-- Introduction to dynamical systems ([https://courses.students.ubc.ca/cs/courseschedule?pname=subjarea&tname=subj-course&dept=MATH&course=552 UBC course])
+- Introduction to dynamical systems ([https://personal.math.ubc.ca/~nagata/m552/ UBC course])
 - Data-Driven Modelling (UBC course)
 - Linear systems and control ([https://www.ulaval.ca/etudes/cours/gel-2005-systemes-et-commande-lineaires U Laval course])
 - Industrial process control ([https://www.ulaval.ca/etudes/cours/gel-7063-commande-industrielle U Laval course])
